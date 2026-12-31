@@ -3,32 +3,122 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kedai Kaini 01</title>
+  <title>Kedai Kaini 01 | Kasir</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>Kedai Kaini 01</h1>
-    <p>Sistem Kasir</p>
+    <a class="brand" href="#" onclick="showPage('home')">
+      <span class="logo">K</span>
+      <span>Kedai Kaini 01<small>Rasa nyaman, suasana berkesan</small></span>
+    </a>
+
+    <nav class="nav">
+      <button class="active" data-page="home">Beranda</button>
+      <button data-page="menu">Menu</button>
+      <button data-page="order" class="cart-nav">Pesanan <em id="badge">0</em></button>
+      <button data-page="about">Tentang</button>
+    </nav>
   </header>
 
-  <main>
-    <section class="menu">
-      <h2>Daftar Menu</h2>
-      <input id="search" type="search" placeholder="Cari menu...">
-      <div id="menu-list" class="menu-list"></div>
+  <main class="wrap">
+    <section class="page active" id="home">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">KEDAI KAINI 01</p>
+          <h1>Hangatnya rasa,<br>nyamannya suasana.</h1>
+          <p>Pilih menu favoritmu dan buat pesanan dengan mudah.</p>
+          <button class="gold-btn" onclick="showPage('menu')">Jelajahi menu →</button>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h2>Temukan favoritmu</h2>
+          <p>Beragam pilihan untuk menemani harimu.</p>
+        </div>
+        <button class="link-btn" onclick="showPage('menu')">Lihat semua menu →</button>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <span>🍗</span><h3>Makanan berat</h3>
+          <p>Menu mengenyangkan seperti ayam dan mi spesial.</p>
+        </article>
+        <article class="feature">
+          <span>🍟</span><h3>Camilan favorit</h3>
+          <p>Camilan hangat dan lezat untuk dinikmati kapan saja.</p>
+        </article>
+        <article class="feature">
+          <span>☕</span><h3>Minuman pilihan</h3>
+          <p>Kopi, teh, dan minuman segar tersedia panas maupun dingin.</p>
+        </article>
+      </div>
     </section>
 
-    <section class="order">
-      <h2>Pesanan</h2>
-      <label for="customer">Nama pelanggan (opsional)</label>
-      <input id="customer" placeholder="Nama pelanggan">
-      <div id="cart"></div>
-      <p class="total">Total: <strong id="total">Rp0</strong></p>
-      <button id="clear">Kosongkan</button>
-      <button id="pay">Bayar dan cetak struk</button>
+    <section class="page" id="menu">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">PILIHAN KAMI</p>
+          <h2>Jelajahi Menu</h2>
+          <p>Tekan tombol + untuk memasukkan menu ke pesanan.</p>
+        </div>
+      </div>
+      <input class="search" id="search" placeholder="⌕  Cari makanan atau minuman...">
+      <div class="filters" id="filters"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="page" id="order">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">SIAP DINIKMATI</p>
+          <h2>Pesanan kamu</h2>
+          <p>Periksa pesanan sebelum mencetak struk.</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Keranjang</h2>
+            <button class="small-btn" id="clear">Kosongkan</button>
+          </div>
+          <label class="label" for="customer">Nama pelanggan (opsional)</label>
+          <input class="text-input" id="customer" placeholder="Nama pelanggan">
+          <div id="cartList"></div>
+        </section>
+
+        <aside class="panel">
+          <h2>Ringkasan</h2>
+          <div class="totals">
+            <div><span>Jumlah item</span><b id="count">0</b></div>
+            <div class="grand"><span>Total bayar</span><b id="total">Rp0</b></div>
+          </div>
+          <button id="pay" class="green-btn" disabled>Bayar dan cetak struk</button>
+        </aside>
+      </div>
+    </section>
+
+    <section class="page" id="about">
+      <div class="about">
+        <p class="eyebrow">TENTANG WEBSITE</p>
+        <h2>Selamat datang di Kedai Kaini 01</h2>
+        <p>
+          Website ini merupakan simulasi sistem kasir Kedai Kaini 01.
+          Pengunjung dapat melihat pilihan menu, memasukkan item ke keranjang,
+          menghitung total pesanan, dan mencetak struk melalui browser.
+        </p>
+        <div class="about-card">
+          <strong>Catatan</strong>
+          <p>Harga menu yang tersedia merupakan contoh. Ubah harga pada data menu di file JavaScript sesuai kebutuhan.</p>
+        </div>
+      </div>
     </section>
   </main>
+
+  <footer>© 2026 <b>Kedai Kaini 01</b>, Website simulasi Tugas Akhir</footer>
+  <div id="toast" class="toast">Menu ditambahkan ke pesanan</div>
 
   <script src="script.js"></script>
 </body>
