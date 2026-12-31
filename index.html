@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kedai Kaini 01</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Kedai Kaini 01</h1>
+    <p>Sistem Kasir</p>
+  </header>
+
+  <main>
+    <section class="menu">
+      <h2>Daftar Menu</h2>
+      <input id="search" type="search" placeholder="Cari menu...">
+      <div id="menu-list" class="menu-list"></div>
+    </section>
+
+    <section class="order">
+      <h2>Pesanan</h2>
+      <label for="customer">Nama pelanggan (opsional)</label>
+      <input id="customer" placeholder="Nama pelanggan">
+      <div id="cart"></div>
+      <p class="total">Total: <strong id="total">Rp0</strong></p>
+      <button id="clear">Kosongkan</button>
+      <button id="pay">Bayar dan cetak struk</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

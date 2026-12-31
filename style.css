@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f5ef;
+  color: #242a25;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 18px 6%;
+  background: #253b2e;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin: 5px 0 0;
+  color: #d5dfd5;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+.menu,
+.order {
+  padding: 20px;
+  background: white;
+  border: 1px solid #e5e7df;
+  border-radius: 14px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #253b2e;
+}
+
+input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #d9ddd5;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.menu-item {
+  padding: 14px;
+  border: 1px solid #e5e7df;
+  border-radius: 10px;
+}
+
+.menu-item h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.menu-item button,
+.order button {
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #253b2e;
+  color: white;
+  cursor: pointer;
+}
+
+.menu-item button {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.order label {
+  display: block;
+  margin: 12px 0 6px;
+  font-size: 13px;
+}
+
+.cart-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.cart-row button {
+  padding: 3px 8px;
+  margin-left: 4px;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+#clear {
+  background: #777d73;
+}
+
+#pay {
+  width: 100%;
+  margin-top: 8px;
+}
+
+@media (max-width: 800px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
